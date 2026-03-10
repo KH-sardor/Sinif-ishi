@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.conatiner {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+nav {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  /* color: #A1B5BB; */
+}
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+li {
+  color: #a1b5bb;
+}
+li:hover {
+  color: #1c9f08;
+  cursor: pointer;
+}
+.logo {
+  color: #fff;
+  font-size: 30px;
+}
+.btn {
+  color: white;
+  padding: 5px;
+  border: none;
+  background-color: #145e76;
+  border-radius: 56px;
+  width: 140px;
+  height: 50px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  /* position: ; */
+}
+.bnt img {
+  width: 30px;
+  height: 30px;
+  background-color: #08546c;
+  border: none;
+}
+header {
+  background-color: #08546c;
+  /* position: fixed;/ */
+}
+#hero {
+  background-color: #08546c;
+  padding-top: 50px;
+  padding-bottom: 245px;
+}
+
+p {
+  color: white;
+}
+
+h3 {
+  color: white;
+  font-size: 20px;
+}
+.hero-btn-1 {
+  background-color: #ffa63a;
+  padding: 10px;
+  width: 137px;
+  height: 45px;
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+}
+.hero-btn-2 {
+  background-color: transparent;
+  padding: 10px;
+  width: 137px;
+  height: 45px;
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+}
+.wraper{
+    /* display: flex; */
+    align-items: center;
+}
+.sardor{
+  max-width: 250px;
+}
+@media (min-width: 300px) {
+  ul {
+    display: none;
+  }
+}
+@media (min-width: 300px) {
+  img {
+    width: 300px;
+    height: 400px;
+  }
+}
+@media (min-width: 700px) {
+  img {
+    width: 700px;
+    height: 400px;
+  }
+}
+@media (min-width: 700px) {
+  ul {
+    display: flex;
+  }
+
+  .wraper {
+    display: flex;
+    
+  }
+}
+@media (min-width: 300px) {
+  .bnt img {
+    display: flex;
+  }
+}
+@media (min-width: 600px) {
+  .bnt {
+    display: none;
+  }
+}
+@media (min-width: 300px) {
+  .btn {
+    color: white;
+    padding: 9px;
+    border: none;
+    background-color: #145e76;
+    border-radius: 56px;
+    width: 100px;
+    height: 35px;
+  }
+}
